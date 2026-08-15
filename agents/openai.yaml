@@ -1,0 +1,4 @@
+interface:
+  display_name: "Draft to Repository"
+  short_description: "Publish a local folder to a new GitHub repository"
+  default_prompt: "Use $draft2repo to create a GitHub repository from a local folder, push it over SSH, and optionally remove the verified local copy."
